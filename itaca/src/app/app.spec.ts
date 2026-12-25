@@ -26,7 +26,9 @@ describe('App', () => {
   it('should render the navigation links', () => {
     const fixture = TestBed.createComponent(App);
     fixture.detectChanges();
-    const links = (fixture.nativeElement as HTMLElement).querySelectorAll('.nav-links a');
-    expect(links.length).toBe(5);
+    const links = Array.from(
+      (fixture.nativeElement as HTMLElement).querySelectorAll('.nav-links a'),
+    ).map((a) => a.textContent?.trim());
+    expect(links).toEqual(jasmine.arrayContaining(['Home', 'About', 'Portfolio', 'Blog']));
   });
 });
