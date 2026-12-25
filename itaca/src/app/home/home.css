@@ -172,96 +172,6 @@
   text-align: right;
 }
 
-/* ── Newsletter Section ───────────────────────────────────────── */
-.newsletter-section {
-  display: flex;
-  justify-content: center;
-}
-
-.newsletter-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 16px;
-  max-width: 560px;
-  width: 100%;
-  text-align: center;
-}
-
-.newsletter-title {
-  font-size: 2rem;
-  font-weight: 700;
-  color: #f0ece3;
-  margin: 0;
-}
-
-.newsletter-subtitle {
-  font-size: 1rem;
-  line-height: 1.7;
-  color: #ccc;
-  margin: 0;
-}
-
-.newsletter-form {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.form-group {
-  display: flex;
-  gap: 12px;
-}
-
-.email-input {
-  flex: 1;
-  padding: 14px 18px;
-  background-color: #111;
-  border: 1px solid #333;
-  border-radius: 8px;
-  color: #fff;
-  font-size: 1rem;
-  outline: none;
-  transition: border-color 0.2s ease;
-}
-
-.email-input::placeholder {
-  color: #666;
-}
-
-.email-input:focus {
-  border-color: #f0ece3;
-}
-
-.cta-button {
-  padding: 14px 28px;
-  background-color: #f0ece3;
-  color: #000;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background-color 0.2s ease, opacity 0.2s ease;
-}
-
-.cta-button:hover:not(:disabled) {
-  background-color: #d4cfc8;
-}
-
-.cta-button:disabled {
-  opacity: 0.4;
-  cursor: not-allowed;
-}
-
-.form-note {
-  font-size: 0.8rem;
-  color: #555;
-  margin: 0;
-}
-
 /* ── Responsive ───────────────────────────────────────────────── */
 @media (max-width: 1024px) {
   .container-home {
@@ -299,17 +209,6 @@
   }
 }
 
-/* ── Form feedback ────────────────────────────────────────────── */
-.form-feedback {
-  font-size: 0.85rem;
-  color: #4caf50;
-  margin: 0;
-}
-
-.form-feedback-error {
-  color: #e53935;
-}
-
 @media (max-width: 600px) {
   .container-home {
     padding: 32px 20px;
@@ -331,17 +230,5 @@
 
   .content-block h2 {
     font-size: 1.3rem;
-  }
-
-  .form-group {
-    flex-direction: column;
-  }
-
-  .cta-button {
-    width: 100%;
-  }
-
-  .newsletter-title {
-    font-size: 1.6rem;
   }
 }

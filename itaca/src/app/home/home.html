@@ -200,43 +200,5 @@
       </p>
     </div>
   </section>
-
-  <hr class="section-divider" />
-
-  <!-- Newsletter Section -->
-  <section class="newsletter-section">
-    <div class="newsletter-content">
-      <h2 class="newsletter-title">Stay in the loop</h2>
-      <p class="newsletter-subtitle">
-        Get the latest insights on software architecture, data engineering, and everything Itaca Lab
-        is building — delivered straight to your inbox. No spam, ever.
-      </p>
-      <form class="newsletter-form" (ngSubmit)="saveEmail()" #emailForm="ngForm">
-        <div class="form-group">
-          <input
-            type="email"
-            name="email"
-            [(ngModel)]="email"
-            required
-            placeholder="your@email.com"
-            class="email-input"
-            autocomplete="email"
-          />
-          <button type="submit" class="cta-button" [disabled]="emailForm.invalid">
-            Join the community
-          </button>
-        </div>
-        @if (feedback()) {
-          <p class="form-feedback" [class.form-feedback-error]="!feedback()!.success">
-            {{ feedback()!.message }}
-          </p>
-        } @else {
-          <p class="form-note">
-            By subscribing you agree to receive occasional updates from Itaca Lab.
-          </p>
-        }
-      </form>
-    </div>
-  </section>
 </div>
 
