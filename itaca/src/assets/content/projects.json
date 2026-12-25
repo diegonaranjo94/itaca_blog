@@ -35,6 +35,12 @@
             "title": "Music Collectors Mobile App",
             "content": "Manage albums and your music collection in Android phones.",
             "url": "https://github.com/diegonaranjo94/proyecto_misw4203_apps_movil"
+        },
+        {
+            "project_id": 7,
+            "title": "EyS Landing Page",
+            "content": "Website for EyS (Equipment & Services), a distributor of Titan and Wagner painting equipment in Venezuela. Built with Next.js, React, TypeScript and Tailwind CSS.",
+            "url": "https://eys-landing.vercel.app"
         }
     ]
 }
