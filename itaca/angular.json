@@ -21,7 +21,6 @@
                 "input": "public"
               },
               "src/assets",
-              "src/favicon.ico",
               "src/404.html"
             ],
             "styles": [
@@ -33,7 +32,7 @@
               "entry": "src/server.ts"
             },
             "outputPath": "dist/itaca",
-            "baseHref": "/itaca_blog/"
+            "baseHref": "/"
           },
           "configurations": {
             "production": {

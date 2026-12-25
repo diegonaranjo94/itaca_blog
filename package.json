@@ -21,5 +21,8 @@
   "bugs": {
     "url": "https://github.com/imorangedev/itaca_blog/issues"
   },
-  "homepage": "https://github.com/imorangedev/itaca_blog#readme"
+  "homepage": "https://github.com/imorangedev/itaca_blog#readme",
+  "engines": {
+    "node": "22.x"
+  }
 }
