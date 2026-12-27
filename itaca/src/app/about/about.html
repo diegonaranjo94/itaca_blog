@@ -1,49 +1,45 @@
 <div class="container-about">
   <!-- First Row -->
   <div class="about-row">
-    <h2>Laika (CEO)</h2>
+    <h2>{{ t().about.laika.title }}</h2>
     <div class="row-content">
       <div class="text-section">
-        <p>Laika is the visionary behind every strategic decision — especially those involving snacks, park visits, and optimal nap distribution.
-           With a strong paw in long-term planning, she ensures the company stays aligned with its core values: loyalty, curiosity, and daily sunbathing.
-           Her leadership style combines firm eye contact, tail-driven enthusiasm, and an unmatched ability to sense opportunity (or food) from miles away.
-           When she’s not reviewing quarterly treat projections, she’s mentoring the team on resilience, patience, and the importance of celebrating small wins.</p>
+        @for (paragraph of t().about.laika.paragraphs; track $index) {
+          <p>{{ paragraph }}</p>
+        }
       </div>
       <div class="image-section">
-        <img src="assets/images/ceo_laika.jpeg" alt="About Me" width="350" height="350" />
+        <img src="assets/images/ceo_laika.jpeg" [attr.alt]="t().about.laika.imageAlt" width="350" height="350" />
       </div>
     </div>
   </div>
 
   <!-- Second Row -->
   <div class="about-row about-row-split">
-    <h2>Lulo (CTO)</h2>
+    <h2>{{ t().about.lulo.title }}</h2>
     <div class="row-content split-content">
       <div class="image-section">
-        <img src="assets/images/cto_lulo.jpeg" alt="My Experience" width="350" height="350" />
+        <img src="assets/images/cto_lulo.jpeg" [attr.alt]="t().about.lulo.imageAlt" width="350" height="350" />
       </div>
       <div class="text-section">
-        <p>Lulo is the technical mastermind of the organization, constantly pushing the boundaries of innovation — especially in the fields of strategic barking and perimeter security.</p>
-        <p>She believes in scalable architectures, particularly when it comes to expanding nap locations across the house.
-           Her debugging methodology is simple: stare at the problem, tilt head 45 degrees, reassess, repeat.
-           With a sharp instinct for detecting anomalies (like suspicious delivery people), she ensures the infrastructure remains secure, stable, and snack-compliant.</p>
+        @for (paragraph of t().about.lulo.paragraphs; track $index) {
+          <p>{{ paragraph }}</p>
+        }
       </div>
     </div>
   </div>
 
   <!-- Third Row -->
   <div class="about-row">
-    <h2>Diego (Human Intern)</h2>
+    <h2>{{ t().about.diego.title }}</h2>
     <div class="row-content">
       <div class="text-section">
-        <p>Diego is a software engineer with 7 years of experience working with data across multiple roles, from development to data engineering.
-           He holds a Master’s degree in Software Engineering and currently works extensively with Azure and its data engineering services, building reliable and scalable data solutions.</p>
-        <p>He is continuously learning about software and data architecture, aiming to design systems that are robust, maintainable, and aligned with business goals.</p>
-           He is the creator of the Itaca project, an initiative focused on connecting and teaching others about software and data architecture.
-        <p>Above all, he remains curious, open to learning, and committed to constant improvement — under the supervision of two very capable executives.</p>
+        @for (paragraph of t().about.diego.paragraphs; track $index) {
+          <p>{{ paragraph }}</p>
+        }
       </div>
       <div class="image-section">
-        <img src="assets/images/intern.JPG" alt="My Skills" width="350" height="350" />
+        <img src="assets/images/intern.JPG" [attr.alt]="t().about.diego.imageAlt" width="350" height="350" />
       </div>
     </div>
   </div>

@@ -3,31 +3,13 @@
   <section class="hero-section">
     <div class="hero-text">
       <h1 class="hero-title">Itaca Lab</h1>
-      <p class="hero-tagline">
-        Building bridges between software, data, and the people behind them.
-      </p>
-      <p class="hero-paragraph">
-        Itaca Lab is a creative and technical voyage — a place where ideas are launched like ships
-        into uncharted seas. Inspired by the epic journeys of the Iliad and Odyssey, this space
-        embraces the spirit of exploration, perseverance, and discovery. Founded by a software
-        engineer with a passion for system architecture, programming languages, IoT and data
-        processing, Itaca Lab is where experimentation meets engineering discipline. It is a
-        workshop for building not just software, but the frameworks and infrastructures that empower
-        it — from robust backend architectures to efficient data pipelines, from embedded IoT
-        devices to innovative programming paradigms.
-      </p>
-      <p class="hero-paragraph">
-        In this lab, technology is both the vessel and the ocean. We experiment with emerging tools,
-        design scalable systems, and explore how data and connected devices can transform the way we
-        interact with the world. Our compass points toward creativity, technical excellence, and the
-        pursuit of meaningful solutions. Every line of code, every prototype, and every dataset we
-        work with is part of a greater odyssey — one that blends ancient inspiration with modern
-        innovation. Itaca Lab is not just a destination, but the endless journey toward mastering
-        the craft of building the future.
-      </p>
+      <p class="hero-tagline">{{ t().home.tagline }}</p>
+      @for (paragraph of t().home.intro; track $index) {
+        <p class="hero-paragraph">{{ paragraph }}</p>
+      }
     </div>
     <div class="hero-image">
-      <img src="assets/images/itaca_logo.png" alt="Itaca Lab Logo" />
+      <img src="assets/images/itaca_logo.png" [attr.alt]="t().home.logoAlt" />
     </div>
   </section>
 
@@ -35,7 +17,7 @@
 
   <!-- Companies Carousel -->
   <section class="companies-section">
-    <h2 class="companies-title">Some companies we worked with</h2>
+    <h2 class="companies-title">{{ t().home.companiesTitle }}</h2>
     <div class="carousel-wrapper">
       <div class="carousel-track">
         <!-- Set 1 -->
@@ -164,41 +146,12 @@
 
   <!-- Content Blocks -->
   <section class="content-blocks-section">
-    <div class="content-block align-left">
-      <h2>Software Architect and System Design</h2>
-      <p>
-        At Itaca Lab, we focus on designing systems that are scalable, resilient, and aligned with
-        real business needs. Our approach to software architecture emphasizes simplicity,
-        maintainability, and long-term sustainability. By combining strong engineering principles
-        with modern architectural patterns, we help organizations design systems that can evolve as
-        their products and teams grow. We believe good architecture is not just about technology,
-        but about enabling teams to build reliable software efficiently.
-      </p>
-    </div>
-
-    <div class="content-block align-right">
-      <h2>Data Engineering</h2>
-      <p>
-        Itaca Lab specializes in building reliable data platforms and pipelines that transform raw
-        data into meaningful insights. We focus on designing data systems that are robust,
-        automated, and easy to maintain over time. By applying software engineering principles to
-        data infrastructure, we help organizations improve data quality, trust, and accessibility.
-        Our goal is to enable teams to leverage their data effectively and make better decisions
-        through well-designed data platforms.
-      </p>
-    </div>
-
-    <div class="content-block align-left">
-      <h2>Cloud Engineering</h2>
-      <p>
-        Cloud technologies enable organizations to build flexible and scalable platforms, and at
-        Itaca Lab we help design and implement cloud-native solutions that take full advantage of
-        these capabilities. With experience working in modern cloud ecosystems—particularly within
-        Azure—we focus on building secure, reliable, and cost-efficient infrastructure. Our approach
-        combines cloud engineering with strong foundations in software and data engineering to
-        create platforms that are ready to scale and adapt to future needs.
-      </p>
-    </div>
+    @for (block of t().home.blocks; track $index; let even = $even) {
+      <div class="content-block" [class.align-left]="even" [class.align-right]="!even">
+        <h2>{{ block.title }}</h2>
+        <p>{{ block.text }}</p>
+      </div>
+    }
   </section>
 </div>
 

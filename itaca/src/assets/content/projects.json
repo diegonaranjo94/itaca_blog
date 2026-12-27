@@ -2,44 +2,86 @@
     "projects": [
         {
             "project_id": 1,
-            "title": "ERP System Architecture",
-            "content": "Complete project to improve inventory and logistics of a big food distributor.",
+            "title": {
+                "en": "ERP System Architecture",
+                "es": "Arquitectura de un Sistema ERP"
+            },
+            "content": {
+                "en": "Complete project to improve inventory and logistics of a big food distributor.",
+                "es": "Proyecto completo para mejorar el inventario y la logística de un gran distribuidor de alimentos."
+            },
             "url": "https://github.com/diegonaranjo94/proyecto_final_miso_arquitectura"
         },
         {
             "project_id": 2,
-            "title": "ERP Backend",
-            "content": "Flask backend for the ERP system, with a REST API and a microservices architecture.",
+            "title": {
+                "en": "ERP Backend",
+                "es": "Backend del ERP"
+            },
+            "content": {
+                "en": "Flask backend for the ERP system, with a REST API and a microservices architecture.",
+                "es": "Backend en Flask para el sistema ERP, con una API REST y una arquitectura de microservicios."
+            },
             "url": "https://github.com/diegonaranjo94/proyecto_final_miso_backend"
         },
         {
             "project_id": 3,
-            "title": "ERP Frontend",
-            "content": "Front end with Next.js and React, with a clean and responsive design, and a user-friendly interface.",
+            "title": {
+                "en": "ERP Frontend",
+                "es": "Frontend del ERP"
+            },
+            "content": {
+                "en": "Front end with Next.js and React, with a clean and responsive design, and a user-friendly interface.",
+                "es": "Frontend con Next.js y React, con un diseño limpio y responsivo y una interfaz fácil de usar."
+            },
             "url": "https://github.com/diegonaranjo94/proyecto_final_miso_frontend"
         },
         {
             "project_id": 4,
-            "title": "#DS4A Data Science Project",
-            "content": "Bogota Archive data governance project.",
+            "title": {
+                "en": "#DS4A Data Science Project",
+                "es": "Proyecto de Ciencia de Datos #DS4A"
+            },
+            "content": {
+                "en": "Bogota Archive data governance project.",
+                "es": "Proyecto de gobierno de datos para el Archivo de Bogotá."
+            },
             "url": "https://frequent-parsley-cd1.notion.site/Projects-2fbb7f35f40681419918e5ec1f45e4c5?p=2fbb7f35f40681968019e898386a0877&pm=c"
         },
         {
             "project_id": 5,
-            "title": "World Cusines Information",
-            "content": "Manage different recipes and understand how they are related to the world.",
+            "title": {
+                "en": "World Cusines Information",
+                "es": "Información de Cocinas del Mundo"
+            },
+            "content": {
+                "en": "Manage different recipes and understand how they are related to the world.",
+                "es": "Gestiona diferentes recetas y entiende cómo se relacionan con el mundo."
+            },
             "url": "https://github.com/diegonaranjo94/world_cuisines_api_nest"
         },
         {
             "project_id": 6,
-            "title": "Music Collectors Mobile App",
-            "content": "Manage albums and your music collection in Android phones.",
+            "title": {
+                "en": "Music Collectors Mobile App",
+                "es": "App Móvil para Coleccionistas de Música"
+            },
+            "content": {
+                "en": "Manage albums and your music collection in Android phones.",
+                "es": "Gestiona álbumes y tu colección de música en teléfonos Android."
+            },
             "url": "https://github.com/diegonaranjo94/proyecto_misw4203_apps_movil"
         },
         {
             "project_id": 7,
-            "title": "EyS Landing Page",
-            "content": "Website for EyS (Equipment & Services), a distributor of Titan and Wagner painting equipment in Venezuela. Built with Next.js, React, TypeScript and Tailwind CSS.",
+            "title": {
+                "en": "EyS Landing Page",
+                "es": "Landing Page de EyS"
+            },
+            "content": {
+                "en": "Website for EyS (Equipment & Services), a distributor of Titan and Wagner painting equipment in Venezuela. Built with Next.js, React, TypeScript and Tailwind CSS.",
+                "es": "Sitio web de EyS (Equipment & Services), distribuidor de equipos de pintura Titan y Wagner en Venezuela. Construido con Next.js, React, TypeScript y Tailwind CSS."
+            },
             "url": "https://eys-landing.vercel.app"
         }
     ]

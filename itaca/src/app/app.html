@@ -1,8 +1,11 @@
 <header>
   <div id="container-header">
+    <div class="header-lang">
+      <app-language-switcher />
+    </div>
     <header>
       <div id="logo" class="logo">
-        <a routerLink="/"><img src="assets/logos/itaca_logo_small.png" alt="Itaca Logo" /></a>
+        <a routerLink="/"><img src="assets/logos/itaca_logo_small.png" [attr.alt]="t().home.logoAlt" /></a>
       </div>
       <div id="title">
         <h1>Itaca Lab | Diego Naranjo</h1>
@@ -12,16 +15,18 @@
 </header>
 
 <nav id="container-navbar">
-  <button class="burger-menu" (click)="toggleMenu()" aria-label="Toggle navigation">
+  <button class="burger-menu" (click)="toggleMenu()" [attr.aria-label]="t().nav.toggle"
+    [attr.aria-expanded]="isMenuOpen()">
     ☰
   </button>
   <ul class="nav-links" [class.open]="isMenuOpen()">
-    <li><a [routerLink]="['/']" (click)="toggleMenu()" class="home-link">Home</a></li>
-    <li><a [routerLink]="['about']" (click)="toggleMenu()">About</a></li>
-    <li><a [routerLink]="['/portfolio']" (click)="toggleMenu()">Portfolio</a></li>
-    <li><a [routerLink]="['/blog']" (click)="toggleMenu()">Blog</a></li>
+    <li><a [routerLink]="['/']" (click)="toggleMenu()" class="home-link">{{ t().nav.home }}</a></li>
+    <li><a [routerLink]="['about']" (click)="toggleMenu()">{{ t().nav.about }}</a></li>
+    <li><a [routerLink]="['/portfolio']" (click)="toggleMenu()">{{ t().nav.portfolio }}</a></li>
+    <li><a [routerLink]="['/blog']" (click)="toggleMenu()">{{ t().nav.blog }}</a></li>
     <!-- Contact hidden for now; restore together with the route in app.routes.ts -->
     <!-- <li><a [routerLink]="['/contact']" (click)="toggleMenu()">Contact</a></li> -->
+    <li class="nav-lang"><app-language-switcher /></li>
   </ul>
 </nav>
 
@@ -45,5 +50,5 @@
     </div>
   </div>
   <br>
-  <p>2025 Itaca Lab | Diego Naranjo. All rights reserved.</p>
+  <p>{{ t().footer.rights }}</p>
 </footer>
