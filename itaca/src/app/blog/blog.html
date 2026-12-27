@@ -1,14 +1,14 @@
 <div class="container-blog">
 
-  <h1 class="blog-title">Blog</h1>
-  <p class="blog-subtitle">Thoughts on software, data, and everything in between.</p>
+  <h1 class="blog-title">{{ t().blog.title }}</h1>
+  <p class="blog-subtitle">{{ t().blog.subtitle }}</p>
 
   <div class="posts-grid">
     @for (post of posts(); track post.post_id) {
       <a class="post-card" [href]="post.url" target="_blank" rel="noopener noreferrer">
         <h2 class="post-title">{{ post.title }}</h2>
-        <p class="post-content">{{ post.content }}</p>
-        <span class="post-link-hint">Read more →</span>
+        <p class="post-content">{{ post.content[lang()] }}</p>
+        <span class="post-link-hint">{{ t().blog.cta }}</span>
       </a>
     }
   </div>

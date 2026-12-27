@@ -3,49 +3,73 @@
         {
             "post_id": 1,
             "title": "And now what?",
-            "content": "Once you've finished your bachelor's or master's degree, what's next?",
+            "content": {
+                "en": "Once you've finished your bachelor's or master's degree, what's next?",
+                "es": "Terminaste tu pregrado o tu maestría, ¿y ahora qué sigue?"
+            },
             "url": "https://substack.com/home/post/p-192562920"
         },
         {
             "post_id": 2,
             "title": "This will be about…",
-            "content": "What is going on here?",
+            "content": {
+                "en": "What is going on here?",
+                "es": "¿Qué está pasando aquí?"
+            },
             "url": "https://substack.com/home/post/p-192680837"
         },
         {
             "post_id": 3,
             "title": "Objectives and Constraints: The Starting Point in Architectural Design",
-            "content": "How to start a project?",
+            "content": {
+                "en": "How to start a project?",
+                "es": "¿Cómo empezar un proyecto?"
+            },
             "url": "https://substack.com/home/post/p-192797894"
         },
         {
             "post_id": 4,
             "title": "The Three Faces of Software Architecture",
-            "content": "How to explain what is software architecture?",
+            "content": {
+                "en": "How to explain what is software architecture?",
+                "es": "¿Cómo explicar qué es la arquitectura de software?"
+            },
             "url": "https://substack.com/home/post/p-192798137"
         },
         {
             "post_id": 5,
             "title": "Software Requirements and Constraints",
-            "content": "Here, we continue.",
+            "content": {
+                "en": "Here, we continue.",
+                "es": "Aquí, continuamos."
+            },
             "url": "https://substack.com/home/post/p-192798233"
         },
         {
             "post_id": 6,
             "title": "Concepts and Fundamentals of Quality Attributes",
-            "content": "How to measure what we are doing?",
+            "content": {
+                "en": "How to measure what we are doing?",
+                "es": "¿Cómo medir lo que estamos haciendo?"
+            },
             "url": "https://substack.com/home/post/p-192798340"
         },
         {
             "post_id": 7,
             "title": "How to Prioritize Quality Attributes in Software Architecture?",
-            "content": "Great, there are things we need to do but, Which one should come first?",
+            "content": {
+                "en": "Great, there are things we need to do but, Which one should come first?",
+                "es": "Genial, hay cosas por hacer, pero ¿cuál va primero?"
+            },
             "url": "https://substack.com/home/post/p-194468810"
         },
         {
             "post_id": 8,
             "title": "Architecture, Design, and Diagrams",
-            "content": "How to communicate and understand with the different teams and stakeholders involved in a project?",
+            "content": {
+                "en": "How to communicate and understand with the different teams and stakeholders involved in a project?",
+                "es": "¿Cómo comunicarnos y entendernos con los distintos equipos y stakeholders de un proyecto?"
+            },
             "url": "https://substack.com/home/post/p-195932347"
         }
     ]
